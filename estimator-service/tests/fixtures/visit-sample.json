@@ -1,0 +1,28 @@
+{
+  "visitId": "test-001",
+  "patient": {
+    "first": "Jane",
+    "last": "Doe",
+    "dob": "1980-05-14",
+    "memberId": "XJL123456789"
+  },
+  "payer": {
+    "payerId": "BCBSFL",
+    "planType": "PPO"
+  },
+  "provider": {
+    "npi": "1234567890",
+    "taxId": "59-1234567",
+    "firstName": "Alice",
+    "lastName": "Smith"
+  },
+  "service": {
+    "cptCodes": ["99213", "93000"],
+    "placeOfService": "11",
+    "dos": "2026-04-20",
+    "chargeAmounts": {
+      "99213": 150,
+      "93000": 55
+    }
+  }
+}

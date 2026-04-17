@@ -1,0 +1,23 @@
+{
+  "id": "est-xyz-789",
+  "status": "complete",
+  "totalPatientResponsibility": 65.5,
+  "lines": [
+    {
+      "cpt": "99213",
+      "allowedAmount": 110,
+      "patientResponsibility": 52,
+      "copay": 30,
+      "coinsurance": 22,
+      "deductibleApplied": 0
+    },
+    {
+      "cpt": "93000",
+      "allowedAmount": 40,
+      "patientResponsibility": 13.5,
+      "copay": 0,
+      "coinsurance": 8,
+      "deductibleApplied": 5.5
+    }
+  ]
+}
